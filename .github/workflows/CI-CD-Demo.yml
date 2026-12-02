@@ -24,7 +24,7 @@ jobs:
         run: echo "building ..."
 
   test:
-    needs: [code,build]
+    needs: [build]
     name: Test
     runs-on: ubuntu-latest
 
@@ -33,7 +33,7 @@ jobs:
         run: echo "Test the code !"
 
   deploy:
-    needs: [code,build,test]
+    needs: [test]
     name: Deploy
     runs-on: ubuntu-latest
     
