@@ -1,0 +1,44 @@
+name: CI-CD Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  code:
+    name: Code demo
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Print code message
+        run: echo "Code ..."
+
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: build the code
+        run: echo "building ..."
+
+  test:
+    name: test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: test the code 
+        run: echo "Test the code !"
+
+  deploy:
+    name: deploy
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Depploy the code
+        run: echo "Deploying the app "
+
+
+
+
+
