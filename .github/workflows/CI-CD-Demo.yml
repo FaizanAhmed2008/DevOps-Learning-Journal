@@ -33,7 +33,7 @@ jobs:
         run: echo "Test the code !"
 
   deploy:
-    needs: [test]
+    needs: [build, test]
     name: Deploy
     runs-on: ubuntu-latest
     
